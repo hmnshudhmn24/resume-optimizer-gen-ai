@@ -3,7 +3,7 @@
 An AI assistant that **parses your PDF resume**, **matches it against a job description**, and automatically **suggests targeted edits** to increase your chance of getting noticed.  
 Built using **OpenAI for embeddings & LLM**, lightweight **pdfplumber** parsing, and a Streamlit interface for one-click experiments.
 
----
+
 
 ## ✨ Features
 
@@ -13,7 +13,7 @@ Built using **OpenAI for embeddings & LLM**, lightweight **pdfplumber** parsing,
 - 📝 Use LLM to generate **actionable suggestions**: rewrite summary, highlight weaknesses, propose bullet edits, and give a prioritized action plan
 - 🌐 Simple Streamlit UI — no heavy infra required
 
----
+
 
 ## 🧰 Tech stack
 
@@ -24,7 +24,7 @@ Built using **OpenAI for embeddings & LLM**, lightweight **pdfplumber** parsing,
 - **numpy / scikit-learn** — similarity calculations
 - **python-dotenv** — manage secrets locally
 
----
+
 
 ## ⚙️ Setup
 
@@ -54,7 +54,7 @@ streamlit run streamlit_app.py
 
 Open the Streamlit URL (usually `http://localhost:8501`).
 
----
+
 
 ## 🧠 How it works
 
@@ -69,13 +69,13 @@ Open the Streamlit URL (usually `http://localhost:8501`).
    - 2–3 line rewritten summary
    - 3-step prioritized action plan
 
----
+
 
 ## 🔒 Privacy & safety
 - The app sends resume & job text to OpenAI to compute embeddings and solicit suggestions. **Do not** paste sensitive PII you do not want processed by OpenAI.
 - For local-only workflows: you could swap OpenAI calls for a locally hosted model (advanced — not included here).
 
----
+
 
 ## ✅ Tips for better results
 
@@ -83,7 +83,7 @@ Open the Streamlit URL (usually `http://localhost:8501`).
 - If your resume is a scanned image PDF, run OCR first (not included in this prototype).
 - For best skill extraction, extend `COMMON_SKILLS` in `src/utils.py` with domain-specific keywords.
 
----
+
 
 ## ✨ Next steps / improvements you can add
 
@@ -93,9 +93,3 @@ Open the Streamlit URL (usually `http://localhost:8501`).
 - Improve job scraping with site-specific parsers (LinkedIn, Indeed, Glassdoor)
 - Integrate with GitHub Actions to auto-run checks on resume updates
 
----
-
-## 🧾 License
-MIT — use freely and remix for your portfolio or recruiting projects.
-
-Happy optimizing! 🚀
